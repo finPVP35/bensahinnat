@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T08:01:19Z",
+  "updated": "2026-12-30T16:01:01Z",
   "source": "https://www.hintatutka.net/?lang=fi",
   "location": "Suomi (koko maa)",
   "prices": {
-    "95": 1.915,
-    "98": 2.017,
-    "diesel": 2.265
+    "95": 1.92,
+    "98": 2.022,
+    "diesel": 2.266
   }
 }
